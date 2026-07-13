@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>Task Tracker</h1>
+        <p class="subtitle">Stay organized and get things done.</p>
+      </div>
+      <button id="themeToggle">Dark Mode</button>
+    </div>
+
+    <div class="task-form">
+      <input type="text" id="taskInput" placeholder="Enter a new task..." />
+
+      <div class="task-form-row">
+        <input type="date" id="dueDateInput" />
+
+        <select id="categoryInput">
+          <option value="">Category</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="School">School</option>
+          <option value="Health">Health</option>
+        </select>
+
+        <button id="addTaskBtn">Add Task</button>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="footer">
+      <p id="taskCount">0 tasks left</p>
+      <button id="clearCompletedBtn">Clear Completed</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
